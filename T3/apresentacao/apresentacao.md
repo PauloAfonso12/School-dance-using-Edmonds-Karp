@@ -24,7 +24,7 @@
 │   Algoritmo: Edmonds-Karp (Ford-Fulkerson + BFS)        │
 │   Linguagem: Python 3                                   │
 │                                                         │
-│   Integrantes: [nomes do grupo]                         │
+│   Integrantes: [Paulo, Isaac, Davi]                         │
 │                                                         │
 └─────────────────────────────────────────────────────────┘
 ```

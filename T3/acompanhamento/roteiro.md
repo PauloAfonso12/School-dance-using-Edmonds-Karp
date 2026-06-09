@@ -2,7 +2,7 @@
 **Disciplina:** Resolução de Problemas com Grafos
 **Orientador:** Prof. Me Ricardo Carubbi
 **Problema:** CSES #1696 — School Dance
-**Integrantes:** _(preencha com os nomes)_
+**Integrantes:** _(Paulo Afonso, Isaac Coelho, Davi Martins)_
 
 ---
 
